@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1"/>
+        <title>Cascading Style Sheet - CSS</title>
+        <style>
+            body{
+                background-color: #d9d9f1;
+                font-family: Arial, monospace;
+            }
+
+            #navigation{
+                display: flex;
+                flex-direction: column;
+                justify-content: start;
+            }
+
+            .contenaire-logo{
+                display: flex;
+                justify-content: space-around;
+                align-items: center;
+            }
+
+            .logo-text{
+                text-transform: capitalize;
+                color: #1f79ef;
+            }
+
+            .menu{
+                display: flex;
+                justify-content: space-around;
+                align-items: center;
+                list-style: none;
+                background-color: #caf36a;
+                padding: 15px 5px;
+                box-shadow: 1px 2px rgba(2, 17, 37, 0.26);
+            }
+
+            .menu_item{
+                text-transform: uppercase;
+                font-weight: bold;
+                color: #7c023f;
+            }
+
+            .menu_item:hover, .menu_item:focus, .menu_item.active{
+                color: #1f79ef;
+                font-weight: 300;
+                transition: all 0.3ms;
+            }
+
+            .menu_item:not(:last-child){
+                border-right: 2px solid #7c023f;
+                padding-right: 25px;
+            }
+
+            .menu_item-link{
+                text-decoration: none;
+                color: unset;
+            }
+
+            .formSearch #input-chercher {
+                padding: 10px 5px;
+                outline: none;
+                border: none;
+                width: 300px;
+            }
+
+            button,
+            .input-btn,
+            input[type="submit"],
+            input[type="button"] {
+                cursor: pointer;
+                font-weight: 800;
+                padding: 10px 16px;
+                border-radius: 6px;
+                background: linear-gradient(180deg, #1f79ef 0%, #135dc2 100%);
+                color: white;
+                border: 1px solid #1f79ef;
+                box-shadow: 0 3px 6px rgba(31, 121, 239, 0.25);
+                transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+            }
+
+            button:hover,
+            button:focus,
+            .input-btn:hover,
+            .input-btn:focus,
+            input[type="submit"]:hover,
+            input[type="submit"]:focus,
+            input[type="button"]:hover,
+            input[type="button"]:focus {
+                background: linear-gradient(180deg, #135dc2 0%, #0d47a1 100%);
+                transform: translateY(-1px);
+                box-shadow: 0 6px 12px rgba(13, 71, 161, 0.35);
+                outline: none;
+            }
+
+            #entete_pge{
+                height: 150px;
+            }
+
+            .section-enseignement{
+                background-color: white;
+                border-radius: 4px;
+                text-align: justify;
+                padding: 15px 25px;
+                padding-bottom: 35px;
+            }
+
+            .titre_enseignement{
+                font-size: 48px;
+                padding: 10px 5px;
+                width: 70%;
+                text-align: left;
+            }
+
+            .paragraphe_enseignement{
+                line-height: 1.5;
+                padding: 0 20px;
+            }
+
+            .item-icon{
+                margin-right: 8px;
+            }
+
+            .section-box{
+                display: flex;
+                justify-content: flex-start;
+                margin: 10px 0;
+            }
+
+            .box-left,.box-right{
+                border: 2px solid #caf36a;
+                border-radius: 6px;
+                width: 50%;
+                padding: 15px;
+            }
+
+            .box-left{
+                margin-right: 5px;
+            }
+
+            footer{
+                height: 100px;
+                background-color: white;
+            }
+
+            footer,main,#entete_pge{
+                width: 80%;
+                margin: 0 auto;
+            }
+
+            main{
+                height: auto;
+            }
+        </style>
+    </head>
+    <body>
+        <header id="entete_pge">
+            <nav id="navigation">
+                <div class="contenaire-logo">
+                    <h1 class="logo-text">Enseignement en ligne</h1>
+                    <form action="#" method="post" class="formSearch">
+                        <input type="text" id="input-chercher" placeholder="Search something.....">
+                        <input type="submit" value="Chercher un cours" class="input-btn">
+                    </form>
+                </div>
+
+                <ul class="menu">
+                    <li class="menu_item">
+                        <a href="accueil.html" class="menu_item-link">Accueil</a>
+
+                    </li>
+                    <li class="menu_item">
+                        <a href="cours_en_ligne.html" class="menu_item-link">Cours en ligne</a>
+                    </li>
+                    <li class="menu_item">
+                        <a href="enseignant.html" class="menu_item-link">Enseignant</a>
+                    </li>
+                    <li class="menu_item">
+                        <a href="creer_compte.html" class="menu_item-link">creer compte</a>
+                    </li>
+                    <li class="menu_item">
+                        <a href="contact.html" class="menu_item-link">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="section-enseignement">
+                <h2 class="titre_enseignement">Avez-vous besoin d'une formation taillée à vos attentes?</h2>
+                <p class="paragraphe_enseignement">
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Officia voluptates ullam porro explicabo quis dolore odio, animi facere ratione, aut in? Ut, atque quibusdam exercitationem vero totam aut corporis? Deleniti!
+                </p>
+
+                <p class="paragraphe_enseignement">
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Officia adipisci, laboriosam voluptates facilis cumque quod excepturi exercitationem magni autem fugiat itaque fuga dolores voluptatem vitae accusantium ipsam. Ipsum, neque quos?
+                </p>
+            </section>
+
+            <section class="section-box">
+                <div class="box-left">
+                    <h3>Engagez-vous avec nous</h3>
+                    <ul>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                    </ul>
+                </div>
+                <div class="box-right">
+                    <h3>Pourquoi nous?</h3>
+                    <ul>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                        <li><span class="item-icon">✅</span>Premiere Annee une lesson gratuite</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+
+        <footer style="background-color: #1f79ef; font-weight: bold; color: white; text-align: center;">
+            <p style="padding: 40px;">Enseignement en ligne</p>
+        </footer>
+    </body>
+</html>
+

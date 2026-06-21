@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Créer un compte</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header id="entete_pge">
+    <nav id="navigation">
+        <div class="contenaire-logo">
+            <h1 class="logo-text">Enseignement en ligne</h1>
+            <form action="#" method="post" class="formSearch">
+                <input type="text" id="input-chercher" placeholder="Search something.....">
+                <input type="submit" value="Chercher un cours" class="input-btn">
+            </form>
+        </div>
+
+        <ul class="menu">
+            <li class="menu_item">
+                <a href="index_html_external_css.html" class="menu_item-link">Accueil</a>
+            </li>
+            <li class="menu_item">
+                <a href="index_html_inline_css.html" class="menu_item-link">Cours en ligne</a>
+            </li>
+            <li class="menu_item">
+                <a href="index_html_internal_css.html" class="menu_item-link">Enseignant</a>
+            </li>
+            <li class="menu_item">
+                <a href="creer_compte.html" class="menu_item-link">creer compte</a>
+            </li>
+            <li class="menu_item">
+                <a href="contact.html" class="menu_item-link">Contact</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="section-enseignement">
+        <h2 class="titre_enseignement" style="font-size: 40px;">Créer un compte</h2>
+        <p class="paragraphe_enseignement">Remplissez le formulaire ci-dessous pour créer votre compte.</p>
+
+        <form action="#" method="post" style="padding: 0 20px;">
+            <div style="display:flex; gap: 15px; flex-wrap: wrap;">
+                <div style="flex:1; min-width: 220px;">
+                    <label for="prenom" style="display:block; font-weight: bold; margin-top: 10px;">Prénom</label>
+                    <input id="prenom" type="text" name="prenom" placeholder="Votre prénom" style="width:100%; padding:10px 12px; border-radius:6px; border:1px solid #caf36a; outline:none;">
+                </div>
+                <div style="flex:1; min-width: 220px;">
+                    <label for="nom" style="display:block; font-weight: bold; margin-top: 10px;">Nom</label>
+                    <input id="nom" type="text" name="nom" placeholder="Votre nom" style="width:100%; padding:10px 12px; border-radius:6px; border:1px solid #caf36a; outline:none;">
+                </div>
+            </div>
+
+            <div>
+                <label for="email" style="display:block; font-weight: bold; margin-top: 10px;">Email</label>
+                <input id="email" type="email" name="email" placeholder="Votre email" style="width:100%; padding:10px 12px; border-radius:6px; border:1px solid #caf36a; outline:none;">
+            </div>
+
+            <div style="display:flex; gap: 15px; flex-wrap: wrap;">
+                <div style="flex:1; min-width: 220px;">
+                    <label for="mdp" style="display:block; font-weight: bold; margin-top: 10px;">Mot de passe</label>
+                    <input id="mdp" type="password" name="mot_de_passe" placeholder="Votre mot de passe" style="width:100%; padding:10px 12px; border-radius:6px; border:1px solid #caf36a; outline:none;">
+                </div>
+                <div style="flex:1; min-width: 220px;">
+                    <label for="mdp2" style="display:block; font-weight: bold; margin-top: 10px;">Confirmer</label>
+                    <input id="mdp2" type="password" name="confirmer_mdp" placeholder="Confirmez votre mot de passe" style="width:100%; padding:10px 12px; border-radius:6px; border:1px solid #caf36a; outline:none;">
+                </div>
+            </div>
+
+            <button type="submit" style="margin-top: 15px;">Créer le compte</button>
+        </form>
+    </section>
+</main>
+
+<footer style="background-color: #1f79ef; font-weight: bold; color: white; text-align: center;">
+    <p style="padding: 40px;">Enseignement en ligne</p>
+</footer>
+</body>
+</html>
+
